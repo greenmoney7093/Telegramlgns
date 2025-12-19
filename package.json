@@ -6,7 +6,6 @@
   "main": "monitor.js",
   "scripts": {
     "start": "node monitor.js"
-    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
