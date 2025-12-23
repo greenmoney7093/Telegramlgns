@@ -122,12 +122,7 @@ for (const d of daiQuote.dexes) {
     await notifyTelegram(msg);
   } else {
     console.log("No opportunity");
-     console.log(">>> OPPORTUNITY FOUND <<<");
-
-    const msg =
-      `$$$$$$$$ LGNS is greater than sLGNS$$$$$$$$$$          final sLGNS: ${slgnsFinal}`;
-    await notifyTelegram(msg);
-
+    
 
   }
 }
