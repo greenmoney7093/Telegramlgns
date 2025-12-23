@@ -8,8 +8,8 @@ const LGNS  = "0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01";
 const SLGNS = "0x99a57e6c8558bc6689f894e068733adf83c19725";
 const DAI   = "0x8f3cf7ad23cd3cadbd9735aff958023239c6a063";
 
-const AMOUNT_IN = 1; // 1 LGNS
-const THRESHOLD = 1.002;
+const AMOUNT_IN = 150; // 1 LGNS
+const THRESHOLD = 1.0002;
 const SLIPPAGE_PERCENT = 1;
 
 const RPC = "https://polygon-rpc.com";
@@ -105,7 +105,7 @@ for (const d of daiQuote.dexes) {
 
   /* ---------- DISPLAY ---------- */
 
-  console.log("Initial LGNS :", "1.000000");
+  console.log("Initial LGNS :", "150.000000");
   console.log("DAI received :", daiFromQSv3);
   console.log("sLGNS final  :", slgnsFinal);
   console.log("--------------------------------------");
@@ -118,10 +118,15 @@ for (const d of daiQuote.dexes) {
     console.log(">>> OPPORTUNITY FOUND <<<");
 
     const msg =
-      '$$$$$$$$ LGNS is greater than sLGNS$$$$$$$$$$          final sLGNS: ${slgnsFinal}'
+      `$$$$$$$$ LGNS is greater than sLGNS$$$$$$$$$$          final sLGNS: ${slgnsFinal}`;
     await notifyTelegram(msg);
   } else {
     console.log("No opportunity");
+     console.log(">>> OPPORTUNITY FOUND <<<");
+
+    const msg =
+      `$$$$$$$$ LGNS is greater than sLGNS$$$$$$$$$$          final sLGNS: ${slgnsFinal}`;
+    await notifyTelegram(msg);
 
 
   }
