@@ -57,7 +57,7 @@ async function quoteOpenOcean(tokenIn, tokenOut, amountIn) {
 async function notifyTelegram(message) {
   try {
     await axios.get(
-      "https://api.telegram.org/bot8424608553:AAF1OPmz4f41d5AWTMXpbNq3Duc3fPIExV8/sendMessage?chat_id=1003118263",
+      "https://api.telegram.org/bot8424608553:AAF1OPmz4f41d5AWTMXpbNq3Duc3fPIExV8/sendMessage?chat_id=-1003512755878",
       {
         params: {
           text: message,
@@ -118,7 +118,7 @@ for (const d of daiQuote.dexes) {
     console.log(">>> OPPORTUNITY FOUND <<<");
 
     const msg =
-      `$$$$$$$$ LGNS is greater than sLGNS$$$$$$$$$$          final sLGNS: ${slgnsFinal}`;
+      `$$$$$$$$ 150 tokens trade LGNS is greater than sLGNS$$$$$$$$$$          final sLGNS: ${slgnsFinal}`;
     await notifyTelegram(msg);
   } else {
     console.log("No opportunity");
